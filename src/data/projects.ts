@@ -1,9 +1,10 @@
 // src/data/projects.ts — CORRECTED 2026-11-13, updated 2026-11-14
 // 2026-11-14 fixes: "Live Demo" buttons linked to GitHub repos, not live sites —
 // the detail panel renders demoLink as "Live Demo", so demoLink is now kept ONLY where
-// a live site was verified. Business Website Template (Vercel) and RealSync CRM
-// (Vercel) have verified live demos; the other five projects keep repoLink only;
-// no live demo is claimed for them.
+// a live site was verified. Five projects have verified live demos — Business Website
+// Template (Vercel), RealSync CRM (Vercel), personal-tracker (Vercel), Hiawatha Brown
+// 2026 (hiawatha2026.com), and Baseline (Vercel); the other three (MyNotes, Event
+// Dashboard, Timespan Calculator) keep repoLink only; no live demo is claimed for them.
 // Hiawatha tags now include Next.js + Tailwind CSS (its repo README: Next.js 16,
 // React 19, TypeScript, Tailwind v4). Timespan Calculator is a Chrome extension,
 // not a generic web utility — description/tags corrected to say so.
@@ -103,19 +104,19 @@ export const projects = [
   {
     title: "MyNotes",
     description:
-      "A lightweight SwiftUI note-taking application with local storage persistence and a clean, distraction-free interface.",
+      "A SwiftUI note-taking app with block-based pages, folders, tags, custom themes, iCloud sync, global search, export, widgets, voice notes, and handwriting.",
     image: "/project2.jpg",
     tags: ["SwiftUI", "Swift"],
     featured: false,
     repoLink: "https://github.com/morrowchristian/MyNotes",
     modal: {
       longDescription:
-        "A simple and fast note-taking tool designed for everyday use. Features instant saving, a minimal UI, and smooth interactions.",
+        "A SwiftUI note-taking app built around blocks — text, to-dos, calendar, quotes, code, images, toggles, links, voice notes, and drawings — with templates for common page types. Pages organize into folders, filter by tags, and restyle with custom themes, with a polished dark mode. iCloud sync keeps notes across devices, global search finds any page or block, and pages export as Markdown, PDF, or print. Home screen widgets show recent pages, and voice notes and Apple Pencil drawing work as blocks.",
       images: ["/project2.jpg"],
       highlights: [
-        "Local storage persistence",
-        "Minimal, distraction-free UI",
-        "Fast and lightweight",
+        "Block-based notes with folders, tags & templates",
+        "iCloud sync, global search & export (Markdown/PDF/print)",
+        "Voice notes, handwriting & home screen widgets",
       ],
     },
   },

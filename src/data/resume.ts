@@ -187,7 +187,7 @@ export const resume: ResumeData = {
     {
       name: "Hiawatha City Council / Hiawatha Brown 2026",
       description:
-        "TypeScript civic and campaign websites for Cleveland, TN. Built the campaign site and brand identity as Campaign Manager & Digital Strategist.",
+        "TypeScript civic and campaign websites for Cleveland, TN. Built the campaign site and brand identity as Campaign Manager & Digital Strategist. Live: hiawatha2026.com",
       tech: "TypeScript · Next.js · Tailwind CSS",
     },
     {
