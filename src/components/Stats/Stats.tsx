@@ -15,14 +15,14 @@ interface Stat {
 
 // Verified facts only:
 // - 9 projects on the Portfolio page.
-// - 3 live demos: Business Website Template, RealSync CRM, Baseline.
+// - 5 live demos: Business Website Template, RealSync CRM, personal-tracker, Hiawatha Brown 2026, Baseline.
 // - 3.7 GPA: B.S. Computer Science: Software Systems, Cum Laude, UTC.
 // - 7+ years in high-urgency support & operations (Operations
 //   Manager 2019–2022, Dakota 2022–2024, Ascent 2024–2026,
 //   Eagle 2026–present).
 const STATS: Stat[] = [
   { value: "9", label: "Projects" },
-  { value: "3", label: "Live demos" },
+  { value: "5", label: "Live demos" },
   { value: "3.7", label: "GPA" },
   { value: "7+", label: "Years in support & operations" },
 ];
