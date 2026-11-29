@@ -16,6 +16,14 @@ interface NewsItem {
 const NEWS_ITEMS: NewsItem[] = [
   {
     date: "Nov 2026",
+    text: "One-click demo logins shipped — Baseline and personal-tracker now let any visitor try the app with no account needed.",
+  },
+  {
+    date: "Nov 2026",
+    text: "personal-tracker live — React + Django task tracker on Vercel and Render with GitHub sign-in; MyNotes 15-item roadmap complete.",
+  },
+  {
+    date: "Nov 2026",
     text: "Baseline live on Vercel — construction job costing & crew scheduling, with roles & auth and a single-page dashboard.",
   },
   {
