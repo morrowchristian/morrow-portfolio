@@ -12,6 +12,8 @@
 // 2026-11-25: skills gained proficiency tiers (strong / working / familiar), assigned from
 // shipped-work evidence — strong = core across multiple shipped projects, working = used in a
 // shipped project, familiar = occasional exposure. Levels are Christian's to correct.
+// 2026-12-13: RealSync project entry updated for the self-hosted Docker deployment
+// (live URL realsync.tailaef3ad.ts.net, Docker added to the tech line).
 export interface ResumeExperience {
   role: string;
   company: string;
@@ -163,8 +165,8 @@ export const resume: ResumeData = {
     {
       name: "RealSync CRM",
       description:
-        "Full-stack CRM for home service businesses (Django + React + Postgres): leads, estimates, follow-ups, contracts, signup/trial, per-user isolation. Live: real-sync-eta.vercel.app",
-      tech: "Django · React · Postgres",
+        "Full-stack CRM for home service businesses (Django + React + Postgres): leads, estimates, follow-ups, contracts, signup/trial, per-user isolation. Containerized with Docker Compose (Postgres, Django/Gunicorn, nginx reverse proxy) and self-hosted behind a Tailscale Funnel HTTPS tunnel with debug off and localhost-only ports. Live: realsync.tailaef3ad.ts.net",
+      tech: "Django · React · Postgres · Docker",
     },
     {
       name: "Baseline",

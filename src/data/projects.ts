@@ -2,7 +2,7 @@
 // 2026-11-14 fixes: "Live Demo" buttons linked to GitHub repos, not live sites —
 // the detail panel renders demoLink as "Live Demo", so demoLink is now kept ONLY where
 // a live site was verified. Five projects have verified live demos — Business Website
-// Template (Vercel), RealSync CRM (Vercel), personal-tracker (Vercel), Hiawatha Brown
+// Template (Vercel), RealSync CRM (self-hosted), personal-tracker (Vercel), Hiawatha Brown
 // 2026 (hiawatha2026.com), and Baseline (Vercel); the other three (MyNotes, Event
 // Dashboard, Timespan Calculator) keep repoLink only; no live demo is claimed for them.
 // Hiawatha tags now include Next.js + Tailwind CSS (its repo README: Next.js 16,
@@ -19,6 +19,8 @@
 // 2026-11-23: RealSync CRM added second (featured) with its verified Vercel demo
 // and a real screenshot of the live dashboard as its thumbnail
 // (public/realsync-dashboard.png).
+// 2026-12-13: RealSync demo link moved to the self-hosted Docker deployment
+// (realsync.tailaef3ad.ts.net, Tailscale Funnel); Vercel/Render remains a backup.
 export const projects = [
   {
     title: "Business Website Template",
@@ -43,20 +45,21 @@ export const projects = [
   {
     title: "RealSync CRM",
     description:
-      "A full-stack CRM for lead and contract management — Django REST API with JWT authentication, React frontend, PostgreSQL, and a real dashboard, deployed live.",
+      "A full-stack CRM for home service businesses — Django REST API with JWT authentication, React frontend, PostgreSQL. Containerized with Docker Compose and self-hosted behind a Tailscale Funnel HTTPS tunnel; guest demo, no account needed.",
     image: "/realsync-dashboard.png",
-    tags: ["Django", "React", "TypeScript", "PostgreSQL"],
+    tags: ["Django", "React", "TypeScript", "PostgreSQL", "Docker"],
     featured: true,
-    demoLink: "https://real-sync-eta.vercel.app",
+    demoLink: "https://realsync.tailaef3ad.ts.net",
     repoLink: "https://github.com/morrowchristian/RealSync",
     modal: {
       longDescription:
-        "A full-stack CRM for lead and contract management. JWT authentication with token refresh, lead and contract management with archive and restore, and a real dashboard with lead counts by status, contracts, pending signatures, and recent leads. The lead form is wide and professional — grouped Contact, Details, and Lead Info sections with company, lead source, notes, and preferred contact method, real labels, and frontend plus backend validation — and an admin can add custom fields and set field preferences in Settings, saved per user in the backend. Lead cards are clickable with a Cards/Sheet table toggle, archive and delete use in-app confirmations, and the sidebar has an active-page highlight.",
+        "A full-stack CRM for lead and contract management. JWT authentication with token refresh, lead and contract management with archive and restore, and a real dashboard with lead counts by status, contracts, pending signatures, and recent leads. The lead form is wide and professional — grouped Contact, Details, and Lead Info sections with company, lead source, notes, and preferred contact method, real labels, and frontend plus backend validation — and an admin can add custom fields and set field preferences in Settings, saved per user in the backend. Lead cards are clickable with a Cards/Sheet table toggle, archive and delete use in-app confirmations, and the sidebar has an active-page highlight. The full stack runs in Docker Compose (Postgres, Django/Gunicorn, nginx reverse proxy) self-hosted on a home server and exposed over HTTPS via Tailscale Funnel — no cold starts, and the guest demo at /demo needs no account.",
       images: ["/realsync-dashboard.png"],
       highlights: [
         "Lead & contract management with archive and restore",
         "Sophisticated lead form with validation and admin-configurable custom fields",
         "Dashboard, clickable cards, and Cards/Sheet views",
+        "Self-hosted Docker deployment with guest demo — no account needed",
       ],
     },
   },
