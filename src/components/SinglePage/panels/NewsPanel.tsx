@@ -1,5 +1,5 @@
 // src/components/SinglePage/panels/NewsPanel.tsx — the News tab
-// (sidebar-tabs redesign, 2026-11-26). The 7-entry timeline from
+// (sidebar-tabs redesign, 2026-11-26). The milestone timeline from
 // the old News section, inside the shared panel frame. Most
 // recent first; entries are plain text, no links. Add new entries
 // at the TOP of NEWS_ITEMS so the newest milestone stays first.
@@ -14,6 +14,10 @@ interface NewsItem {
 
 // Add new milestones at the TOP (most recent first).
 const NEWS_ITEMS: NewsItem[] = [
+  {
+    date: "Dec 2026",
+    text: "RealSync self-hosted — containerized the full stack with Docker Compose and put it live on a home server via Tailscale Funnel, HTTPS with no cold starts; guest demo needs no account.",
+  },
   {
     date: "Nov 2026",
     text: "One-click demo logins shipped — Baseline and personal-tracker now let any visitor try the app with no account needed.",
