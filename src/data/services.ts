@@ -3,6 +3,7 @@
 // a live demo or the repo. No generic agency titles, no invented
 // achievements or numbers. The services live in the hero (Bio) as
 // "What I build" rows, not as a standalone section.
+// 2026-12-14: RealSync CTA now points at the self-hosted deployment.
 import { FaCode, FaLaptopCode, FaMobileAlt } from "react-icons/fa";
 
 export const services = [
@@ -23,7 +24,7 @@ export const services = [
     icon: FaCode,
     cta: {
       label: "See RealSync live",
-      href: "https://real-sync-eta.vercel.app",
+      href: "https://realsync.tailaef3ad.ts.net",
     },
   },
   {
