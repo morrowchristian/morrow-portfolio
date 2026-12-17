@@ -100,11 +100,9 @@
   letter-spacing: 0.5px;
 }
 
-/* Full-width top bar (sidebar-profile layout, 2026-11-26): on
-   the single page the bar stretches to 100% of the viewport —
-   no 1280px cap — and the monogram is a square, matching the
-   design. The old routes keep the capped bar and the round
-   monogram. */
+/* Full-width top bar (sidebar-profile layout, 2026-11-26): the
+   bar stretches to 100% of the viewport — no 1280px cap — and
+   the monogram is a square, matching the design. */
 .navbar--full .navbar__inner {
   max-width: none;
 }
@@ -113,7 +111,7 @@
   border-radius: 8px;
 }
 
-/* Résumé download (single page only): an outlined pill in the
+/* Résumé download: an outlined pill in the
    top bar, mono uppercase, matching the old hero's secondary
    CTA at bar scale. The short label is the mobile fallback. */
 .navbar__resume {
@@ -151,40 +149,8 @@
   gap: var(--space-16);
 }
 
-/* Page menu: mono uppercase links, the current page red with a
-   red underline. Smaller than the old buttons were (0.70rem,
-   tighter tracking) so the bar does not feel crowded. */
-.navbar__menu {
-  display: flex;
-  align-items: center;
-  gap: var(--space-16);
-}
-
-.navbar__link {
-  padding-bottom: 2px;
-  border-bottom: 2px solid transparent;
-  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
-  font-size: 0.70rem;
-  font-weight: 500;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--color-muted);
-  text-decoration: none;
-  white-space: nowrap;
-  transition: color var(--transition-fast), border-bottom-color var(--transition-fast);
-}
-
-.navbar__link:hover {
-  color: var(--color-ink);
-}
-
-.navbar__link--active {
-  color: var(--color-accent);
-  border-bottom-color: var(--color-accent);
-}
-
-/* Social links (GitHub, LinkedIn) at the top right, after the
-   page menu: a hairline divider, then two ink icons that turn
+/* Social links (GitHub, LinkedIn) at the top right: a hairline
+   divider, then two ink icons that turn
    red on hover. Small enough to fit the bar at every width. */
 .navbar__socials {
   display: flex;
@@ -236,57 +202,9 @@
   border-color: var(--color-accent);
 }
 
-/* Hamburger: hidden except on mobile (≤768px), where it
-   replaces the inline menu. Three ink lines; when open they
-   turn into an X. */
-.navbar__hamburger {
-  display: none;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  gap: 5px;
-  width: 36px;
-  height: 36px;
-  padding: 0;
-  background: none;
-  border: none;
-  cursor: pointer;
-}
-
-.navbar__hamburger span {
-  display: block;
-  width: 18px;
-  height: 2px;
-  background: var(--color-ink);
-  transition: transform var(--transition-fast), opacity var(--transition-fast);
-}
-
-.navbar__hamburger--open span:nth-child(1) {
-  transform: translateY(7px) rotate(45deg);
-}
-
-.navbar__hamburger--open span:nth-child(2) {
-  opacity: 0;
-}
-
-.navbar__hamburger--open span:nth-child(3) {
-  transform: translateY(-7px) rotate(-45deg);
-}
-
-/* Dropdown panel: hidden by default; on mobile it drops below
-   the bar when open, paper with a hairline bottom rule and a
-   soft shadow. Links stack vertically, mono uppercase, large
-   with generous tap targets, the current page red and bold. */
-.navbar__dropdown {
-  display: none;
-}
-
 @media (max-width: 1024px) {
   /* The subtitle is the widest part of the brand; hiding it
-     frees ~84px so the menu still fits. The menu text scales
-     down a touch more here (0.65rem, tighter gap) instead of
-     collapsing into a hamburger — the full menu stays visible
-     on anything that is not a mobile screen. */
+     frees room for the résumé button and icons. */
   .navbar__brand-subtitle {
     display: none;
   }
@@ -295,14 +213,6 @@
     gap: var(--space-12);
   }
 
-  .navbar__menu {
-    gap: var(--space-12);
-  }
-
-  .navbar__link {
-    font-size: 0.65rem;
-    letter-spacing: 0.06em;
-  }
 }
 
 @media (max-width: 768px) {
@@ -315,7 +225,7 @@
     display: none;
   }
 
-  /* Single page: the top bar keeps the name (subtitle stays
+  /* The top bar keeps the name (subtitle stays
      hidden — it already is at ≤1024px), the résumé button, and
      the icons, compacted. The résumé label shortens to
      "Résumé" and the gaps tighten so the bar fits at 390px. */
@@ -348,56 +258,4 @@
     display: inline;
   }
 
-  /* Only on mobile does the inline menu give way to the
-     hamburger. */
-  .navbar__menu {
-    display: none;
-  }
-
-  .navbar__hamburger {
-    display: flex;
-  }
-
-  .navbar__dropdown--open {
-    display: flex;
-    flex-direction: column;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    right: 0;
-    padding: 8px var(--space-16) 16px;
-    background: var(--color-paper);
-    border-bottom: 1px solid var(--color-line);
-    box-shadow: 0 12px 24px var(--color-shadow);
-  }
-
-  .navbar__dropdown-link {
-    padding: 16px 0;
-    border-bottom: 1px solid var(--color-line-soft);
-    font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
-    font-size: 1rem;
-    font-weight: 500;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--color-muted);
-    text-decoration: none;
-    /* The section links are <button>s, not <a>s — left-align
-       the text and drop the button chrome. */
-    text-align: left;
-    background: transparent;
-    cursor: pointer;
-  }
-
-  .navbar__dropdown-link:last-child {
-    border-bottom: none;
-  }
-
-  .navbar__dropdown-link:hover {
-    color: var(--color-ink);
-  }
-
-  .navbar__dropdown-link--active {
-    color: var(--color-accent);
-    font-weight: 600;
-  }
 }
