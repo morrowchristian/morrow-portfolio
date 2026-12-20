@@ -16,12 +16,12 @@
    an extreme width. 1 column on mobile. */
 .projects-panel__grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-  gap: 1.5rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.75rem;
   align-items: stretch;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 1100px) {
   .projects-panel__grid {
     grid-template-columns: 1fr;
   }
@@ -43,7 +43,7 @@
    different native ratios; the banner is a crop, not the whole
    image). */
 .projects-panel__media {
-  aspect-ratio: 16 / 7;
+  aspect-ratio: 16 / 9;
   overflow: hidden;
   border-bottom: 1px solid var(--color-line);
   background: var(--color-surface);
@@ -66,7 +66,7 @@
 
 .projects-panel__title {
   font-family: "Newsreader", Georgia, "Times New Roman", serif;
-  font-size: clamp(1.4rem, 1.25rem + 0.6vw, 1.75rem);
+  font-size: clamp(1.25rem, 1.15rem + 0.35vw, 1.45rem);
   font-weight: 500;
   line-height: 1.15;
   letter-spacing: -0.01em;
@@ -76,7 +76,7 @@
 
 .projects-panel__description {
   font-family: "Newsreader", Georgia, "Times New Roman", serif;
-  font-size: clamp(0.98rem, 0.92rem + 0.25vw, 1.1rem);
+  font-size: 1rem;
   line-height: 1.6;
   color: var(--color-muted);
   margin: 0;
