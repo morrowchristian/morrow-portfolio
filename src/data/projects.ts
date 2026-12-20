@@ -19,6 +19,8 @@
 // 2026-11-23: RealSync CRM added second (featured) with its verified Vercel demo
 // and a real screenshot of the live dashboard as its thumbnail
 // (public/realsync-dashboard.png).
+// 2026-12-20: modal.decisions added per project (judgment receipts draft,
+// Christian-approved wording) and rendered on each project card.
 // 2026-12-13: RealSync demo link moved to the self-hosted Docker deployment
 // (realsync.tailaef3ad.ts.net, Tailscale Funnel); Vercel/Render remains a backup.
 export const projects = [
@@ -39,6 +41,11 @@ export const projects = [
         "15 reusable components with a live explorer",
         "Complete example site built from the components",
         "Guides: Page Catalog, Technical Checklist, Design Tokens",
+      ],
+      decisions: [
+        "Preview-first component explorer, so a business owner can compare styles without reading code.",
+        "North Georgia Awning is example content in the showcase; the live client site stays untouched.",
+        "Each component carries multiple style options instead of one fixed look.",
       ],
     },
   },
@@ -61,6 +68,11 @@ export const projects = [
         "Dashboard, clickable cards, and Cards/Sheet views",
         "Self-hosted Docker deployment with guest demo — no account needed",
       ],
+      decisions: [
+        "Self-hosted on a spare Mac via Docker + Tailscale Funnel after Oracle's free tier had no capacity — $0/mo, public guest demo, admin stays local-only.",
+        "Scoped to home services: no estimate or lead goes cold.",
+        "Read-only guest demo instead of open trial data, so visitors see real screens without polluting an account.",
+      ],
     },
   },
   {
@@ -82,6 +94,11 @@ export const projects = [
         "JWT authentication and protected routes",
         "Per-user task isolation",
       ],
+      decisions: [
+        "Kept GitHub OAuth instead of removing auth; added one-click demo login so visitors see it working without an account.",
+        "Moved the database to Neon before Render's free tier expired — config change, not a rewrite.",
+        "Demo creates a fresh seeded user per click, so visitors never see each other's tasks.",
+      ],
     },
   },
   {
@@ -102,6 +119,10 @@ export const projects = [
         "Campaign defeated the incumbent",
         "Built with Next.js, React & TypeScript",
       ],
+      decisions: [
+        "Built for a real City Council campaign Christian also managed — site and strategy were the same job.",
+        "Live at hiawatha2026.com; the campaign defeated the incumbent.",
+      ],
     },
   },
   {
@@ -120,6 +141,10 @@ export const projects = [
         "Block-based notes with folders, tags & templates",
         "iCloud sync, global search & export (Markdown/PDF/print)",
         "Voice notes, handwriting & home screen widgets",
+      ],
+      decisions: [
+        "SwiftUI, no external dependencies; block-based pages (text, to-do, calendar, code, drawing, voice).",
+        "Honest status: still being verified in Xcode — iCloud/CloudKit and widget setup happen on Christian's Mac.",
       ],
     },
   },
@@ -140,6 +165,10 @@ export const projects = [
         "Event and task management",
         "Responsive and modular components",
       ],
+      decisions: [
+        "Featured for the dashboard UI work; repo-only for now, no live demo claimed.",
+        "Known cleanup queued: hardcoded placeholder user in the header/team grid.",
+      ],
     },
   },
   {
@@ -158,6 +187,10 @@ export const projects = [
         "Smart time parsing",
         "Add-minutes calculation",
         "Clean and simple UI",
+      ],
+      decisions: [
+        "Small utility, shipped v1.1.0: calculate time spans with a clear, single-purpose UI.",
+        "Kept deliberately narrow — one job, done cleanly.",
       ],
     },
   },
@@ -178,6 +211,11 @@ export const projects = [
         "Single-page journal dashboard with KPI cards and budget donut",
         "Role-based access: Owner, Project Manager, Crew Member, Viewer",
         "Job costing vs budget with over-budget alerts",
+      ],
+      decisions: [
+        "Scoped to construction job costing + crew scheduling only, so it doesn't overlap RealSync.",
+        "Roles (Owner / Project Manager / Crew Member / Viewer) gate money visibility — Crew sees schedule, not costs.",
+        "One-click demo signs visitors in as a shared demo Owner; shared seed data is a known trade-off.",
       ],
     },
   },

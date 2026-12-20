@@ -60,6 +60,24 @@ export const AboutPanel: React.FC = () => (
     </div>
 
     <div className="tabs-panel__block">
+      <h3 className="tabs-panel__subhead">How I work</h3>
+      <ul className="about-panel__how-i-work">
+        <li>
+          Demo-ability test: a visitor should see it working without me
+          there to show it.
+        </li>
+        <li>
+          Verify live before claiming done; honest claims only, no
+          inflated metrics.
+        </li>
+        <li>
+          Cost-careful by default: free tiers and self-hosting before
+          paid anything.
+        </li>
+      </ul>
+    </div>
+
+    <div className="tabs-panel__block">
       <h3 className="tabs-panel__subhead">At a glance</h3>
       <Stats />
     </div>
