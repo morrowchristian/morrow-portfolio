@@ -32,6 +32,14 @@ export const ProjectsPanel: React.FC = () => (
               <li key={item}>{item}</li>
             ))}
           </ul>
+          <div className="projects-panel__decisions">
+            <h4 className="projects-panel__decisions-title">Decisions</h4>
+            <ul className="projects-panel__decisions-list">
+              {p.modal.decisions.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </div>
           <div className="projects-panel__tech">
             {p.tags.map((tag) => (
               <span key={tag} className="projects-panel__tag">

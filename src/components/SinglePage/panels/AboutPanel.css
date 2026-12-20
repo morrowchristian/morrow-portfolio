@@ -89,3 +89,29 @@
   max-width: none;
   padding-inline: 0;
 }
+
+/* How I work strip (2026-12-20), matching intro type. */
+.about-panel__how-i-work {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-family: "Newsreader", Georgia, "Times New Roman", serif;
+  font-size: clamp(0.98rem, 0.92rem + 0.25vw, 1.1rem);
+  line-height: 1.6;
+  color: var(--color-muted);
+  margin: 0;
+  padding: 0;
+}
+.about-panel__how-i-work li {
+  display: flex;
+  gap: 0.6rem;
+}
+.about-panel__how-i-work li::before {
+  content: "";
+  flex: none;
+  width: 7px;
+  height: 7px;
+  margin-top: 0.5em;
+  background: var(--color-accent);
+}
