@@ -202,6 +202,10 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  /* 40px tap target (was ~17px icon-only hit area, Dec 21 audit). */
+  width: 40px;
+  height: 40px;
+  margin: -8px -4px;
   font-size: 1.05rem;
   color: var(--color-muted);
   text-decoration: none;
